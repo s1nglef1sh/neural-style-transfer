@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+outputs/
+*.png
+*.jpg
+*.jpeg
+.DS_Store
+.idea/
+.vscode/
+*.ipynb_checkpoints/

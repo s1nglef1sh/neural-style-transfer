@@ -1,0 +1,8 @@
+{
+  "name": "neural-style-transfer",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "docx": "^9.7.1"
+  }
+}
