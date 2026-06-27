@@ -11,3 +11,6 @@ outputs/
 .idea/
 .vscode/
 *.ipynb_checkpoints/
+node_modules/
+data/
+experiments/
